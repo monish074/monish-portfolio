@@ -1,0 +1,1082 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MONISH S | Software Engineer & CSE Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Cinzel:wght@600;700;800&family=Great+Vibes&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+            serifCert: ['"Cinzel"', 'serif'],
+            scriptCert: ['"Great Vibes"', 'cursive'],
+          },
+          colors: {
+            brand: {
+              bg: '#070b14',
+              surface: '#0d1322',
+              card: '#131c31',
+              cardHover: '#18243e',
+              border: '#1e293b',
+              accent: '#38bdf8',
+              accentGlow: 'rgba(56, 189, 248, 0.15)',
+              primary: '#6366f1',
+              emerald: '#10b981',
+              gold: '#f59e0b',
+            }
+          },
+          boxShadow: {
+            'glow-cyan': '0 0 25px -5px rgba(56, 189, 248, 0.3)',
+            'glow-card': '0 10px 30px -10px rgba(0, 0, 0, 0.5)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    ::-webkit-scrollbar { width: 8px; }
+    ::-webkit-scrollbar-track { background: #070b14; }
+    ::-webkit-scrollbar-thumb { background: #1e293b; border-radius: 4px; }
+    ::-webkit-scrollbar-thumb:hover { background: #38bdf8; }
+
+    .bg-grid-pattern {
+      background-size: 40px 40px;
+      background-image:
+        linear-gradient(to right, rgba(255,255,255,.03) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255,255,255,.03) 1px, transparent 1px);
+    }
+
+    /* ================= ACADEMIC MARKS ================= */
+
+.mark-card {
+  position: relative;
+  padding: 22px;
+  border-radius: 18px;
+  background: linear-gradient(145deg, #0d1322, #090e1a);
+  border: 1px solid #1e293b;
+  transition: all 0.3s ease;
+}
+
+.mark-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(56, 189, 248, 0.55);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.35);
+}
+
+.mark-card .subject-code {
+  display: inline-block;
+  padding: 5px 10px;
+  margin-bottom: 12px;
+  border-radius: 7px;
+  background: rgba(99, 102, 241, 0.15);
+  border: 1px solid rgba(99, 102, 241, 0.35);
+  color: #a5b4fc;
+  font-family: monospace;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.mark-card h3 {
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.45;
+  min-height: 46px;
+}
+
+.mark-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid #1e293b;
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+.mark-info strong {
+  color: #38bdf8;
+  font-family: monospace;
+  font-size: 14px;
+}
+
+.grade {
+  display: inline-block;
+  margin-top: 14px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 800;
+  font-family: monospace;
+}
+
+.grade-a {
+  color: #4ade80;
+  background: rgba(34, 197, 94, 0.12);
+  border: 1px solid rgba(34, 197, 94, 0.3);
+}
+
+.grade-b {
+  color: #facc15;
+  background: rgba(234, 179, 8, 0.12);
+  border: 1px solid rgba(234, 179, 8, 0.3);
+}
+
+.grade-c {
+  color: #fb923c;
+  background: rgba(249, 115, 22, 0.12);
+  border: 1px solid rgba(249, 115, 22, 0.3);
+}
+</style>
+</head>
+
+<body class="bg-[#070b14] text-slate-200 font-sans antialiased selection:bg-sky-500 selection:text-slate-950">
+
+<header class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 py-4 px-6" id="navbar">
+  <div class="max-w-7xl mx-auto flex items-center justify-between px-6 py-3 rounded-2xl bg-[#0d1322]/80 backdrop-blur-xl border border-slate-800/80 shadow-2xl">
+    <a href="#hero" class="flex items-center gap-2 group">
+      <span class="w-8 h-8 rounded-lg bg-gradient-to-tr from-sky-500 to-indigo-600 flex items-center justify-center text-white font-black text-sm shadow-glow-cyan">M</span>
+      <span class="text-lg font-bold tracking-tight text-white group-hover:text-sky-400 transition">MONISH<span class="text-sky-400">.S</span></span>
+    </a>
+
+    <nav class="hidden lg:flex items-center space-x-8 text-xs font-semibold uppercase tracking-wider text-slate-300">
+      <a href="#about" class="hover:text-sky-400 transition">About</a>
+      <a href="#skills" class="hover:text-sky-400 transition">Skills</a>
+      <a href="#experience" class="hover:text-sky-400 transition">Experience</a>
+      <a href="#certifications" class="hover:text-sky-400 transition">Certifications</a>
+      <a href="#education" class="hover:text-sky-400 transition">Education</a>
+      <a href="#contact" class="hover:text-sky-400 transition">Contact</a>
+    </nav>
+
+    <div class="hidden sm:flex items-center gap-3">
+      <a href="https://github.com/monish074" target="_blank" class="w-9 h-9 rounded-xl bg-slate-800/60 border border-slate-700 flex items-center justify-center text-slate-300 hover:text-white hover:border-sky-400 transition" title="GitHub Profile"><i class="fa-brands fa-github"></i></a>
+      <a href="https://www.linkedin.com/in/monish-s-6998a4325?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" class="w-9 h-9 rounded-xl bg-slate-800/60 border border-slate-700 flex items-center justify-center text-slate-300 hover:text-sky-400 hover:border-sky-400 transition" title="LinkedIn Profile"><i class="fa-brands fa-linkedin"></i></a>
+      <a href="mailto:sm7512551@gmail.com" class="px-4 py-2 rounded-xl bg-sky-500 hover:bg-sky-400 text-slate-950 font-bold text-xs shadow-glow-cyan transition flex items-center gap-2"><i class="fa-solid fa-paper-plane"></i> Let's Talk</a>
+    </div>
+
+    <button id="mobileMenuBtn" class="lg:hidden text-slate-300 hover:text-white text-xl"><i class="fa-solid fa-bars"></i></button>
+  </div>
+
+  <div id="mobileMenu" class="hidden lg:hidden max-w-7xl mx-auto mt-3 p-6 rounded-2xl bg-[#0d1322]/95 backdrop-blur-2xl border border-slate-800 space-y-4 text-center">
+    <a href="#about" class="block text-sm font-semibold text-slate-300 hover:text-sky-400 transition mobile-link">About</a>
+    <a href="#skills" class="block text-sm font-semibold text-slate-300 hover:text-sky-400 transition mobile-link">Skills</a>
+    <a href="#experience" class="block text-sm font-semibold text-slate-300 hover:text-sky-400 transition mobile-link">Experience</a>
+    <a href="#certifications" class="block text-sm font-semibold text-slate-300 hover:text-sky-400 transition mobile-link">Certifications</a>
+    <a href="#education" class="block text-sm font-semibold text-slate-300 hover:text-sky-400 transition mobile-link">Education</a>
+    <a href="#contact" class="block text-sm font-semibold text-slate-300 hover:text-sky-400 transition mobile-link">Contact</a>
+  </div>
+</header>
+
+<section id="hero" class="min-h-screen relative flex items-center justify-center pt-32 pb-20 px-6 bg-grid-pattern overflow-hidden">
+  <div class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-sky-500/10 rounded-full blur-[140px] pointer-events-none"></div>
+  <div class="absolute bottom-10 right-10 w-96 h-96 bg-indigo-500/10 rounded-full blur-[120px] pointer-events-none"></div>
+
+  <div class="max-w-5xl mx-auto text-center relative z-10 space-y-8">
+    <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-slate-900/90 border border-slate-700/80 shadow-lg text-xs font-medium text-sky-400">
+      <span class="w-2.5 h-2.5 rounded-full bg-sky-400 animate-ping"></span>
+      <span>B.E Computer Science & Engineering Undergraduate</span>
+    </div>
+
+    <div class="space-y-4">
+      <h1 class="text-4xl sm:text-6xl md:text-7xl font-extrabold text-white tracking-tight leading-[1.1]">
+        Architecting Scalable Code, <br class="hidden sm:inline" />
+        <span class="text-transparent bg-clip-text bg-gradient-to-r from-sky-400 via-indigo-400 to-purple-400">Databases & Web Systems</span>
+      </h1>
+      <p class="text-base sm:text-xl text-slate-400 font-normal max-w-3xl mx-auto leading-relaxed">
+        I am <strong class="text-slate-200">MONISH S</strong>, a software developer and computer science undergraduate passionate about high-efficiency full stack development, relational database engineering, and modern HCI principles.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-2 md:grid-cols-5 gap-4 max-w-4xl mx-auto pt-4">
+      <div class="p-4 rounded-xl bg-[#0d1322]/80 border border-slate-800 shadow-glow-card"><div class="text-2xl sm:text-3xl font-extrabold text-sky-400 font-mono">8.03</div><div class="text-xs text-slate-400 uppercase tracking-wider mt-1 font-semibold">College CGPA</div></div>
+      <div class="p-4 rounded-xl bg-[#0d1322]/80 border border-slate-800 shadow-glow-card"><div class="text-2xl sm:text-3xl font-extrabold text-amber-400 font-mono">96%</div><div class="text-xs text-slate-400 uppercase tracking-wider mt-1 font-semibold">NPTEL HCI Elite</div></div>
+      <div class="p-4 rounded-xl bg-[#0d1322]/80 border border-slate-800 shadow-glow-card"><div class="text-2xl sm:text-3xl font-extrabold text-sky-300 font-mono">78%</div><div class="text-xs text-slate-400 uppercase tracking-wider mt-1 font-semibold">NPTEL IoT Elite</div></div>
+      <div class="p-4 rounded-xl bg-[#0d1322]/80 border border-slate-800 shadow-glow-card"><div class="text-2xl sm:text-3xl font-extrabold text-emerald-400 font-mono">2</div><div class="text-xs text-slate-400 uppercase tracking-wider mt-1 font-semibold">Industry Internships</div></div>
+      <div class="p-4 rounded-xl bg-[#0d1322]/80 border border-slate-800 shadow-glow-card col-span-2 md:col-span-1"><div class="text-2xl sm:text-3xl font-extrabold text-purple-400 font-mono">Oracle</div><div class="text-xs text-slate-400 uppercase tracking-wider mt-1 font-semibold">SQL Certified</div></div>
+    </div>
+
+    <div class="flex flex-wrap justify-center gap-4 pt-4">
+      <a href="#certifications" class="px-7 py-3.5 bg-gradient-to-r from-sky-500 to-indigo-600 hover:from-sky-400 hover:to-indigo-500 text-slate-950 font-bold rounded-xl shadow-glow-cyan transition transform hover:-translate-y-0.5 flex items-center gap-2"><i class="fa-solid fa-certificate"></i> Explore Verified Certificates</a>
+      <a href="#experience" class="px-7 py-3.5 bg-slate-900/90 hover:bg-slate-800 border border-slate-700 text-white font-semibold rounded-xl transition transform hover:-translate-y-0.5 flex items-center gap-2"><i class="fa-solid fa-briefcase"></i> View Internships & Work</a>
+    </div>
+
+    <div class="flex justify-center items-center gap-6 pt-4 text-slate-400">
+      <a href="https://github.com/monish074" target="_blank" class="hover:text-sky-400 text-xl transition flex items-center gap-2"><i class="fa-brands fa-github"></i> <span class="text-xs font-mono">GitHub</span></a>
+      <span class="text-slate-700">&bull;</span>
+      <a href="https://www.linkedin.com/in/monish-s-6998a4325?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" class="hover:text-sky-400 text-xl transition flex items-center gap-2"><i class="fa-brands fa-linkedin"></i> <span class="text-xs font-mono">LinkedIn</span></a>
+      <span class="text-slate-700">&bull;</span>
+      <a href="https://leetcode.com/" target="_blank" class="hover:text-amber-400 text-xl transition flex items-center gap-2"><i class="fa-solid fa-code"></i> <span class="text-xs font-mono">LeetCode</span></a>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="py-24 px-6 bg-[#090e1a] border-t border-slate-800/80">
+  <div class="max-w-6xl mx-auto">
+    <div class="flex flex-col md:flex-row md:items-end justify-between mb-12">
+      <div><span class="text-xs uppercase tracking-widest text-sky-400 font-bold font-mono">// PROFILE OVERVIEW</span><h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-2">Engineering Mindset & Ambition</h2></div>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+      <div class="lg:col-span-7 p-8 rounded-2xl bg-[#0d1322] border border-slate-800 flex flex-col justify-between space-y-6">
+        <div class="space-y-4 text-slate-300 text-base leading-relaxed">
+          <p>I am a driven Computer Science and Engineering undergraduate at <strong class="text-white">Saveetha Institute of Medical and Technical Sciences (SIMATS), Chennai</strong>. My academic trajectory is defined by a strong foundation in core software engineering, object-oriented systems, and database management.</p>
+          <p>Beyond the classroom, I have built real-world solutions through two hands-on internships at <strong class="text-white">MAKJUZ Technologies</strong> in <strong class="text-sky-400">Full Stack Development</strong> and <strong class="text-indigo-400">Data Science</strong>.</p>
+          <p>I have also earned globally recognized professional accreditations, including an <strong class="text-white">Oracle Database SQL Certified Specialist</strong> credential and two NPTEL Elite certifications from IIT Madras, IIT Kharagpur, and IIIT Delhi.</p>
+        </div>
+        <div class="grid grid-cols-2 sm:grid-cols-3 gap-4 pt-4 border-t border-slate-800 text-xs">
+          <div><span class="text-slate-500 block uppercase tracking-wider font-semibold">Degree</span><span class="text-slate-200 font-medium mt-0.5 block">B.E - CSE (2023–2027)</span></div>
+          <div><span class="text-slate-500 block uppercase tracking-wider font-semibold">College CGPA</span><span class="text-emerald-400 font-bold mt-0.5 block">8.03 CGPA</span></div>
+          <div><span class="text-slate-500 block uppercase tracking-wider font-semibold">Location</span><span class="text-slate-200 font-medium mt-0.5 block">Tamil Nadu, India</span></div>
+        </div>
+      </div>
+
+      <div class="lg:col-span-5 p-8 rounded-2xl bg-[#0a0f1d] border border-slate-800 flex flex-col justify-between space-y-6">
+        <div class="space-y-4">
+          <div class="w-12 h-12 rounded-xl bg-sky-500/10 border border-sky-500/20 flex items-center justify-center text-sky-400 text-xl"><i class="fa-solid fa-layer-group"></i></div>
+          <h3 class="text-xl font-bold text-white leading-snug">Blending structured Engineering discipline with core Practical full Stack agility and database engineering.</h3>
+          <p class="text-sm text-slate-400 leading-relaxed">Seeking entry-level Software Engineer roles in high-impact MNCs to build resilient applications and deliver clean, enterprise-grade digital systems.</p>
+        </div>
+        <div class="space-y-2.5 pt-4 border-t border-slate-800 text-xs text-slate-300">
+          <div class="flex items-center gap-2"><i class="fa-solid fa-check text-sky-400"></i><span>Rapid Learner & Problem Solver</span></div>
+          <div class="flex items-center gap-2"><i class="fa-solid fa-check text-sky-400"></i><span>Collaborative Team Player & Independent Contributor</span></div>
+          <div class="flex items-center gap-2"><i class="fa-solid fa-check text-sky-400"></i><span>Disciplined Execution & Time Management</span></div>
+        </div>
+        <a href="#contact" class="w-full py-3 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-center text-xs font-bold text-white transition block">Let's Connect</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="py-24 px-6 border-t border-slate-800">
+  <div class="max-w-6xl mx-auto">
+    <div class="text-center max-w-2xl mx-auto mb-16 space-y-3">
+      <span class="text-xs uppercase tracking-widest text-sky-400 font-bold font-mono">// TECHNICAL ARSENAL</span>
+      <h2 class="text-3xl sm:text-4xl font-extrabold text-white">Skills & Core Competencies</h2>
+      <p class="text-sm text-slate-400">A structured balance of fundamental computer science theory, enterprise SQL data management, and practical web tooling.</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div class="p-6 rounded-2xl bg-[#0d1322] border border-slate-800/80 hover:border-sky-500/40 transition group">
+        <div class="w-12 h-12 rounded-xl bg-sky-500/10 border border-sky-500/20 flex items-center justify-center text-sky-400 text-xl mb-6 group-hover:scale-110 transition"><i class="fa-solid fa-code"></i></div>
+        <h3 class="text-base font-bold text-white mb-2">Languages</h3><p class="text-xs text-slate-400 mb-4">Core languages used for problem solving and backend scripts.</p>
+        <div class="flex flex-wrap gap-1.5"><span class="px-2.5 py-1 rounded-md bg-slate-800/80 border border-slate-700 text-xs font-mono text-slate-200">Java</span><span class="px-2.5 py-1 rounded-md bg-slate-800/80 border border-slate-700 text-xs font-mono text-slate-200">Python</span><span class="px-2.5 py-1 rounded-md bg-slate-800/80 border border-slate-700 text-xs font-mono text-slate-200">C</span><span class="px-2.5 py-1 rounded-md bg-slate-800/80 border border-slate-700 text-xs font-mono text-slate-200">C++</span></div>
+      </div>
+
+      <div class="p-6 rounded-2xl bg-[#0d1322] border border-slate-800/80 hover:border-indigo-500/40 transition group">
+        <div class="w-12 h-12 rounded-xl bg-indigo-500/10 border border-indigo-500/20 flex items-center justify-center text-indigo-400 text-xl mb-6 group-hover:scale-110 transition"><i class="fa-solid fa-laptop-code"></i></div>
+        <h3 class="text-base font-bold text-white mb-2">Web Technologies</h3><p class="text-xs text-slate-400 mb-4">Frontend and UI engineering tooling for web applications.</p>
+        <div class="flex flex-wrap gap-1.5"><span class="px-2.5 py-1 rounded-md bg-slate-800/80 border border-slate-700 text-xs font-mono text-slate-200">HTML5</span><span class="px-2.5 py-1 rounded-md bg-slate-800/80 border border-slate-700 text-xs font-mono text-slate-200">CSS3</span><span class="px-2.5 py-1 rounded-md bg-slate-800/80 border border-slate-700 text-xs font-mono text-slate-200">JavaScript</span><span class="px-2.5 py-1 rounded-md bg-slate-800/80 border border-slate-700 text-xs font-mono text-slate-200">Bootstrap</span><span class="px-2.5 py-1 rounded-md bg-slate-800/80 border border-slate-700 text-xs font-mono text-slate-200">Tailwind</span></div>
+      </div>
+
+      <div class="p-6 rounded-2xl bg-[#0d1322] border border-slate-800/80 hover:border-emerald-500/40 transition group">
+        <div class="w-12 h-12 rounded-xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-emerald-400 text-xl mb-6 group-hover:scale-110 transition"><i class="fa-solid fa-database"></i></div>
+        <h3 class="text-base font-bold text-white mb-2">Databases & Theory</h3><p class="text-xs text-slate-400 mb-4">Database administration, queries, and computer science foundations.</p>
+        <div class="flex flex-wrap gap-1.5"><span class="px-2.5 py-1 rounded-md bg-slate-800/80 border border-slate-700 text-xs font-mono text-slate-200">Oracle SQL</span><span class="px-2.5 py-1 rounded-md bg-slate-800/80 border border-slate-700 text-xs font-mono text-slate-200">DBMS</span><span class="px-2.5 py-1 rounded-md bg-slate-800/80 border border-slate-700 text-xs font-mono text-slate-200">Data Structures</span><span class="px-2.5 py-1 rounded-md bg-slate-800/80 border border-slate-700 text-xs font-mono text-slate-200">OOPs</span></div>
+      </div>
+
+      <div class="p-6 rounded-2xl bg-[#0d1322] border border-slate-800/80 hover:border-purple-500/40 transition group">
+        <div class="w-12 h-12 rounded-xl bg-purple-500/10 border border-purple-500/20 flex items-center justify-center text-purple-400 text-xl mb-6 group-hover:scale-110 transition"><i class="fa-solid fa-terminal"></i></div>
+        <h3 class="text-base font-bold text-white mb-2">Tools & Environments</h3><p class="text-xs text-slate-400 mb-4">Development ecosystem, version control, and problem hubs.</p>
+        <div class="flex flex-wrap gap-1.5"><span class="px-2.5 py-1 rounded-md bg-slate-800/80 border border-slate-700 text-xs font-mono text-slate-200">VS Code</span><span class="px-2.5 py-1 rounded-md bg-slate-800/80 border border-slate-700 text-xs font-mono text-slate-200">Git</span><span class="px-2.5 py-1 rounded-md bg-slate-800/80 border border-slate-700 text-xs font-mono text-slate-200">GitHub</span><span class="px-2.5 py-1 rounded-md bg-slate-800/80 border border-slate-700 text-xs font-mono text-slate-200">LeetCode</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience" class="py-24 px-6 bg-[#090e1a] border-t border-slate-800">
+  <div class="max-w-6xl mx-auto">
+    <div class="flex flex-col md:flex-row md:items-end justify-between mb-16">
+      <div><span class="text-xs uppercase tracking-widest text-sky-400 font-bold font-mono">// WORK & PROJECTS</span><h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-2">Industry Internships & Development</h2></div>
+      <p class="text-sm text-slate-400 max-w-md mt-4 md:mt-0">Professional experience applying software development workflows to actual business solutions.</p>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+      <div class="p-8 rounded-2xl bg-[#0d1322] border border-slate-800 relative hover:border-sky-500/50 transition">
+        <div class="flex items-center justify-between gap-4 mb-4"><span class="px-3 py-1 rounded-full bg-sky-500/10 border border-sky-500/30 text-xs font-bold text-sky-400 uppercase tracking-wider">Internship</span><span class="text-xs font-mono text-slate-400">01/08/2025 – 31/10/2025</span></div>
+        <h3 class="text-xl font-bold text-white">Full Stack Web Development Intern</h3><h4 class="text-sm font-semibold text-slate-400 mb-4">MAKJUZ Technologies, Kanchipuram</h4>
+        <p class="text-sm text-slate-300 leading-relaxed mb-6">Engineered responsive web applications by architecting dynamic layouts, integrating user authentication workflows, and designing user-friendly frontend experiences.</p>
+        <ul class="text-xs text-slate-400 space-y-2 mb-6">
+          <li class="flex items-start gap-2"><i class="fa-solid fa-check text-sky-400 mt-0.5"></i><span>Built multi-page client portals with structured navigation, form validation, and responsive breakpoints.</span></li>
+          <li class="flex items-start gap-2"><i class="fa-solid fa-check text-sky-400 mt-0.5"></i><span>Collaborated on web application deployment and code reviews within an MSME-certified technical team.</span></li>
+        </ul>
+        <div class="flex flex-wrap gap-2 text-xs font-mono text-slate-300"><span class="px-2.5 py-1 bg-slate-800 rounded-md">HTML5/CSS3</span><span class="px-2.5 py-1 bg-slate-800 rounded-md">JavaScript</span><span class="px-2.5 py-1 bg-slate-800 rounded-md">Responsive UI</span></div>
+      </div>
+
+      <div class="p-8 rounded-2xl bg-[#0d1322] border border-slate-800 relative hover:border-indigo-500/50 transition">
+        <div class="flex items-center justify-between gap-4 mb-4"><span class="px-3 py-1 rounded-full bg-indigo-500/10 border border-indigo-500/30 text-xs font-bold text-indigo-400 uppercase tracking-wider">Internship</span><span class="text-xs font-mono text-slate-400">01/11/2025 – 31/12/2025</span></div>
+        <h3 class="text-xl font-bold text-white">Data Science Intern</h3><h4 class="text-sm font-semibold text-slate-400 mb-4">MAKJUZ Technologies, Kanchipuram</h4>
+        <p class="text-sm text-slate-300 leading-relaxed mb-6">Engaged in analytical computing and dataset handling to identify data patterns, execute statistical pre-processing, and extract structured database insights.</p>
+        <ul class="text-xs text-slate-400 space-y-2 mb-6">
+          <li class="flex items-start gap-2"><i class="fa-solid fa-check text-indigo-400 mt-0.5"></i><span>Implemented exploratory data analysis (EDA) and data transformation workflows using Python libraries.</span></li>
+          <li class="flex items-start gap-2"><i class="fa-solid fa-check text-indigo-400 mt-0.5"></i><span>Queried relational datasets using optimized SQL syntax for reporting and metric extraction.</span></li>
+        </ul>
+        <div class="flex flex-wrap gap-2 text-xs font-mono text-slate-300"><span class="px-2.5 py-1 bg-slate-800 rounded-md">Python</span><span class="px-2.5 py-1 bg-slate-800 rounded-md">SQL Analytics</span><span class="px-2.5 py-1 bg-slate-800 rounded-md">Data Modeling</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="certifications" class="py-24 px-6 border-t border-slate-800 relative bg-[#070b14]">
+  <div class="max-w-6xl mx-auto">
+    <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
+      <span class="text-xs uppercase tracking-widest text-sky-400 font-bold font-mono">// VERIFIED CREDENTIALS</span>
+      <h2 class="text-3xl sm:text-5xl font-extrabold text-white">Certifications & Accreditations</h2>
+      <p class="text-sm text-slate-400">Click on any certificate to view the original certificate document.</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+      <div class="rounded-2xl bg-[#0d1322] border border-slate-800 hover:border-red-500/50 p-6 flex flex-col justify-between transition-all duration-300 shadow-glow-card hover:-translate-y-1">
+        <div>
+          <div class="flex items-center justify-between mb-4"><span class="px-2.5 py-1 rounded bg-red-500/10 border border-red-500/30 text-xs font-bold text-red-400">ORACLE UNIVERSITY</span><span class="text-[10px] font-mono text-slate-400">100909349OCSSQL12C</span></div>
+          <h3 class="text-lg font-bold text-white mb-1">Oracle Database SQL Certified Specialist</h3>
+          <p class="text-xs text-slate-400 mb-4">Oracle Corporation</p>
+          <div class="p-3.5 rounded-xl bg-slate-900/90 border border-slate-800 text-xs text-slate-300 mb-4 leading-relaxed"><div class="text-slate-400 font-semibold uppercase text-[10px] tracking-wider text-sky-400">Knowledge Gained:</div><p>Relational database architecture, DDL/DML execution, schema objects, constraints, complex JOIN operations, indexing, and query optimization.</p></div>
+        </div>
+        <div class="pt-4 border-t border-slate-800/80 flex items-center justify-between"><span class="text-xs font-mono text-slate-500">Nov 06, 2024</span><button onclick="openCertModal('oracle-sql')" class="text-xs font-bold text-sky-400 hover:text-sky-300 flex items-center gap-1.5 cursor-pointer">View Certificate <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i></button></div>
+      </div>
+
+      <div class="rounded-2xl bg-[#0d1322] border border-slate-800 hover:border-amber-500/50 p-6 flex flex-col justify-between transition-all duration-300 shadow-glow-card hover:-translate-y-1 relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-24 h-24 bg-amber-500/5 rounded-bl-full pointer-events-none"></div>
+        <div>
+          <div class="flex items-center justify-between mb-4"><span class="px-2.5 py-1 rounded bg-amber-500/10 border border-amber-500/30 text-xs font-bold text-amber-400">NPTEL ELITE • 96%</span><span class="text-[10px] font-mono text-slate-400">Roll: NOC26CS70</span></div>
+          <h3 class="text-lg font-bold text-white mb-1">Human-Computer Interaction (HCI)</h3>
+          <p class="text-xs text-slate-400 mb-4">IIT Madras & IIIT Delhi • MoE Govt. of India</p>
+          <div class="p-3.5 rounded-xl bg-slate-900/90 border border-slate-800 text-xs text-slate-300 mb-4 leading-relaxed"><div class="text-slate-400 font-semibold uppercase text-[10px] tracking-wider text-amber-400">Knowledge Gained:</div><p>User-centered interface design, cognitive interaction models, accessibility frameworks, usability heuristics, and UX evaluation paradigms.</p></div>
+        </div>
+        <div class="pt-4 border-t border-slate-800/80 flex items-center justify-between"><span class="text-xs font-mono text-slate-500">Jan-Apr 2026 (12 Weeks)</span><button onclick="openCertModal('nptel-hci')" class="text-xs font-bold text-amber-400 hover:text-amber-300 flex items-center gap-1.5 cursor-pointer">View Certificate <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i></button></div>
+      </div>
+
+      <div class="rounded-2xl bg-[#0d1322] border border-slate-800 hover:border-sky-500/50 p-6 flex flex-col justify-between transition-all duration-300 shadow-glow-card hover:-translate-y-1">
+        <div>
+          <div class="flex items-center justify-between mb-4"><span class="px-2.5 py-1 rounded bg-sky-500/10 border border-sky-500/30 text-xs font-bold text-sky-400">NPTEL ELITE • 78%</span><span class="text-[10px] font-mono text-slate-400">Roll: NOC25CS147</span></div>
+          <h3 class="text-lg font-bold text-white mb-1">Introduction to Internet of Things (IoT)</h3>
+          <p class="text-xs text-slate-400 mb-4">IIT Kharagpur • MoE Govt. of India</p>
+          <div class="p-3.5 rounded-xl bg-slate-900/90 border border-slate-800 text-xs text-slate-300 mb-4 leading-relaxed"><div class="text-slate-400 font-semibold uppercase text-[10px] tracking-wider text-sky-400">Knowledge Gained:</div><p>Sensor/actuator interfacing, IoT communication protocols (MQTT/CoAP), wireless sensor networks, embedded platforms, and edge-to-cloud pipelines.</p></div>
+        </div>
+        <div class="pt-4 border-t border-slate-800/80 flex items-center justify-between"><span class="text-xs font-mono text-slate-500">Jul-Oct 2025 (12 Weeks)</span><button onclick="openCertModal('nptel-iot')" class="text-xs font-bold text-sky-400 hover:text-sky-300 flex items-center gap-1.5 cursor-pointer">View Certificate <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i></button></div>
+      </div>
+
+      <div class="rounded-2xl bg-[#0d1322] border border-slate-800 hover:border-emerald-500/50 p-6 flex flex-col justify-between transition-all duration-300 shadow-glow-card hover:-translate-y-1">
+        <div>
+          <div class="flex items-center justify-between mb-4"><span class="px-2.5 py-1 rounded bg-emerald-500/10 border border-emerald-500/30 text-xs font-bold text-emerald-400">INTERNSHIP • MSME</span><span class="text-[10px] font-mono text-slate-400">Full Stack Dev</span></div>
+          <h3 class="text-lg font-bold text-white mb-1">Full Stack Development Certificate</h3>
+          <p class="text-xs text-slate-400 mb-4">MAKJUZ Technologies • Jeevanantham V, Founder</p>
+          <div class="p-3.5 rounded-xl bg-slate-900/90 border border-slate-800 text-xs text-slate-300 mb-4 leading-relaxed"><div class="text-slate-400 font-semibold uppercase text-[10px] tracking-wider text-emerald-400">Knowledge Gained:</div><p>Practical frontend structuring, web user interactions, responsive component styling, DOM events, and collaborative web deployment lifecycle.</p></div>
+        </div>
+        <div class="pt-4 border-t border-slate-800/80 flex items-center justify-between"><span class="text-xs font-mono text-slate-500">01/08/2025 – 31/10/2025</span><button onclick="openCertModal('makjuz-fs')" class="text-xs font-bold text-emerald-400 hover:text-emerald-300 flex items-center gap-1.5 cursor-pointer">View Certificate <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i></button></div>
+      </div>
+
+      <div class="rounded-2xl bg-[#0d1322] border border-slate-800 hover:border-purple-500/50 p-6 flex flex-col justify-between transition-all duration-300 shadow-glow-card hover:-translate-y-1">
+        <div>
+          <div class="flex items-center justify-between mb-4"><span class="px-2.5 py-1 rounded bg-purple-500/10 border border-purple-500/30 text-xs font-bold text-purple-400">INTERNSHIP • MSME</span><span class="text-[10px] font-mono text-slate-400">Data Science</span></div>
+          <h3 class="text-lg font-bold text-white mb-1">Data Science Internship Certificate</h3>
+          <p class="text-xs text-slate-400 mb-4">MAKJUZ Technologies • Jeevanantham V, Founder</p>
+          <div class="p-3.5 rounded-xl bg-slate-900/90 border border-slate-800 text-xs text-slate-300 mb-4 leading-relaxed"><div class="text-slate-400 font-semibold uppercase text-[10px] tracking-wider text-purple-400">Knowledge Gained:</div><p>Dataset handling, statistical inspection, exploratory data structures, analytical algorithm evaluation, and metric generation workflows.</p></div>
+        </div>
+        <div class="pt-4 border-t border-slate-800/80 flex items-center justify-between"><span class="text-xs font-mono text-slate-500">01/11/2025 – 31/12/2025</span><button onclick="openCertModal('makjuz-ds')" class="text-xs font-bold text-purple-400 hover:text-purple-300 flex items-center gap-1.5 cursor-pointer">View Certificate <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i></button></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ORIGINAL PDF CERTIFICATE VIEWER -->
+<div id="certModal" class="fixed inset-0 z-[100] bg-black/90 backdrop-blur-md hidden flex items-center justify-center p-2 sm:p-6 overflow-y-auto">
+  <div class="bg-[#0b1120] border border-slate-700 w-full max-w-6xl rounded-2xl overflow-hidden shadow-2xl relative my-auto">
+
+    <div class="flex items-center justify-between p-4 bg-slate-900 border-b border-slate-800">
+      <div class="flex items-center gap-2">
+        <i class="fa-solid fa-file-pdf text-red-400"></i>
+        <span id="modalCertIssuer" class="text-xs font-mono uppercase tracking-wider text-slate-300">Original Certificate Document</span>
+      </div>
+
+      <div class="flex items-center gap-2">
+        <a id="openFullCertificate"
+           href="#"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="hidden sm:flex px-3 py-2 rounded-lg bg-slate-800 text-xs text-sky-400 hover:text-sky-300 hover:bg-slate-700 items-center gap-2">
+          <i class="fa-solid fa-up-right-from-square"></i>
+          Open Full Screen
+        </a>
+
+        <button onclick="closeCertModal()" class="w-8 h-8 rounded-lg bg-slate-800 text-slate-400 hover:text-white flex items-center justify-center transition cursor-pointer">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+    </div>
+
+    <div class="p-2 sm:p-4 bg-[#050914]">
+      <iframe
+        id="certFrame"
+        src=""
+        class="w-full rounded-xl bg-white border border-slate-700"
+        style="height:78vh; min-height:500px;"
+        title="Original Certificate PDF">
+      </iframe>
+    </div>
+
+    <div class="p-4 bg-slate-900/90 border-t border-slate-800 flex justify-between items-center text-xs">
+      <span class="text-slate-400 font-mono">Recipient: <strong class="text-white">MONISH S</strong></span>
+      <button onclick="closeCertModal()" class="px-5 py-2 bg-slate-800 hover:bg-slate-700 text-white rounded-lg transition font-semibold cursor-pointer">Close Window</button>
+    </div>
+  </div>
+</div>
+
+</div>
+</div>
+
+<!-- ================= ACADEMIC PERFORMANCE ================= -->
+<section id="academic-marks" class="py-24 px-6 bg-[#070b14] border-t border-slate-800">
+
+  <div class="max-w-7xl mx-auto">
+
+    <!-- Section Heading -->
+    <div class="flex flex-col md:flex-row md:items-end justify-between mb-12">
+
+      <div>
+        <span class="text-xs uppercase tracking-widest text-sky-400 font-bold font-mono">
+          // ACADEMIC PERFORMANCE
+        </span>
+
+        <h2 class="text-3xl sm:text-5xl font-extrabold text-white mt-2">
+          Subject Marks
+        </h2>
+      </div>
+
+      <p class="text-sm text-slate-400 max-w-md mt-4 md:mt-0">
+        Academic performance with subject codes, total marks and grades.
+      </p>
+
+    </div>
+
+
+    <!-- Marks Grid -->
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+
+
+      <!-- 01 -->
+      <div class="mark-card">
+        <span class="subject-code">SPIC9</span>
+        <h3>Professional Certification</h3>
+        <div class="mark-info">
+          <span>Total</span>
+          <strong>405 / 500</strong>
+        </div>
+        <span class="grade grade-a">Grade A</span>
+      </div>
+
+
+      <!-- 02 -->
+      <div class="mark-card">
+        <span class="subject-code">UBA06</span>
+        <h3>Applied Mathematics</h3>
+        <div class="mark-info">
+          <span>Total</span>
+          <strong>378.3 / 500</strong>
+        </div>
+        <span class="grade grade-b">Grade B</span>
+      </div>
+
+
+      <!-- 03 -->
+      <div class="mark-card">
+        <span class="subject-code">CSA17</span>
+        <h3>Artificial Intelligence</h3>
+        <div class="mark-info">
+          <span>Total</span>
+          <strong>396 / 500</strong>
+        </div>
+        <span class="grade grade-b">Grade B</span>
+      </div>
+
+
+      <!-- 04 -->
+      <div class="mark-card">
+        <span class="subject-code">BTA01</span>
+        <h3>Biology and Environmental Science for Engineers</h3>
+        <div class="mark-info">
+          <span>Total</span>
+          <strong>395.8 / 500</strong>
+        </div>
+        <span class="grade grade-b">Grade B</span>
+      </div>
+
+
+      <!-- 05 -->
+      <div class="mark-card">
+        <span class="subject-code">CSA02</span>
+        <h3>C Programming</h3>
+        <div class="mark-info">
+          <span>Total</span>
+          <strong>335 / 500</strong>
+        </div>
+        <span class="grade grade-c">Grade C</span>
+      </div>
+
+
+      <!-- 06 -->
+      <div class="mark-card">
+        <span class="subject-code">CSA15</span>
+        <h3>Cloud Computing and Big Data Analytics</h3>
+        <div class="mark-info">
+          <span>Total</span>
+          <strong>404.4 / 500</strong>
+        </div>
+        <span class="grade grade-a">Grade A</span>
+      </div>
+
+
+      <!-- 07 -->
+      <div class="mark-card">
+        <span class="subject-code">CSA14</span>
+        <h3>Compiler Design</h3>
+        <div class="mark-info">
+          <span>Total</span>
+          <strong>328.2 / 500</strong>
+        </div>
+        <span class="grade grade-c">Grade C</span>
+      </div>
+
+
+      <!-- 08 -->
+      <div class="mark-card">
+        <span class="subject-code">CSA12</span>
+        <h3>Computer Architecture</h3>
+        <div class="mark-info">
+          <span>Total</span>
+          <strong>346.2 / 500</strong>
+        </div>
+        <span class="grade grade-c">Grade C</span>
+      </div>
+
+
+      <!-- 09 -->
+      <div class="mark-card">
+        <span class="subject-code">CSA07</span>
+        <h3>Computer Networks</h3>
+        <div class="mark-info">
+          <span>Total</span>
+          <strong>338.5 / 500</strong>
+        </div>
+        <span class="grade grade-c">Grade C</span>
+      </div>
+
+
+      <!-- 10 -->
+      <div class="mark-card">
+        <span class="subject-code">CSA01</span>
+        <h3>Cryptography and Network Security</h3>
+        <div class="mark-info">
+          <span>Total</span>
+          <strong>361.8 / 500</strong>
+        </div>
+        <span class="grade grade-b">Grade B</span>
+      </div>
+
+
+      <!-- 11 -->
+      <div class="mark-card">
+        <span class="subject-code">CSA03</span>
+        <h3>Data Structures</h3>
+        <div class="mark-info">
+          <span>Total</span>
+          <strong>373.2 / 500</strong>
+        </div>
+        <span class="grade grade-b">Grade B</span>
+      </div>
+
+
+      <!-- 12 -->
+      <div class="mark-card">
+        <span class="subject-code">CSA16</span>
+        <h3>Data Warehousing and Data Mining</h3>
+        <div class="mark-info">
+          <span>Total</span>
+          <strong>388.6 / 500</strong>
+        </div>
+        <span class="grade grade-b">Grade B</span>
+      </div>
+
+
+      <!-- 13 -->
+      <div class="mark-card">
+        <span class="subject-code">UBA49</span>
+        <h3>Engineering Chemistry</h3>
+        <div class="mark-info">
+          <span>Total</span>
+          <strong>330.5 / 500</strong>
+        </div>
+        <span class="grade grade-c">Grade C</span>
+      </div>
+
+
+      <!-- 14 -->
+      <div class="mark-card">
+        <span class="subject-code">UBA01</span>
+        <h3>Engineering Mathematics - I</h3>
+        <div class="mark-info">
+          <span>Total</span>
+          <strong>392.8 / 500</strong>
+        </div>
+        <span class="grade grade-b">Grade B</span>
+      </div>
+
+
+      <!-- 15 -->
+      <div class="mark-card">
+        <span class="subject-code">UBA48</span>
+        <h3>Engineering Physics</h3>
+        <div class="mark-info">
+          <span>Total</span>
+          <strong>375.6 / 500</strong>
+        </div>
+        <span class="grade grade-b">Grade B</span>
+      </div>
+
+
+      <!-- 16 -->
+      <div class="mark-card">
+        <span class="subject-code">CSA05</span>
+        <h3>Database Management Systems</h3>
+        <div class="mark-info">
+          <span>Total</span>
+          <strong>407.4 / 500</strong>
+        </div>
+        <span class="grade grade-a">Grade A</span>
+      </div>
+
+
+      <!-- 17 -->
+      <div class="mark-card">
+        <span class="subject-code">CSA06</span>
+        <h3>Design and Analysis of Algorithms</h3>
+        <div class="mark-info">
+          <span>Total</span>
+          <strong>416.5 / 500</strong>
+        </div>
+        <span class="grade grade-a">Grade A</span>
+      </div>
+
+
+      <!-- 18 -->
+      <div class="mark-card">
+        <span class="subject-code">UBA04</span>
+        <h3>Discrete Mathematics</h3>
+        <div class="mark-info">
+          <span>Total</span>
+          <strong>390.7 / 500</strong>
+        </div>
+        <span class="grade grade-b">Grade B</span>
+      </div>
+
+
+      <!-- 19 -->
+      <div class="mark-card">
+        <span class="subject-code">SPIC5</span>
+        <h3>Industrial Internship</h3>
+        <div class="mark-info">
+          <span>Total</span>
+          <strong>390 / 500</strong>
+        </div>
+        <span class="grade grade-b">Grade B</span>
+      </div>
+
+
+      <!-- 20 -->
+      <div class="mark-card">
+        <span class="subject-code">SPIC6</span>
+        <h3>Industrial Internship II</h3>
+        <div class="mark-info">
+          <span>Total</span>
+          <strong>380 / 500</strong>
+        </div>
+        <span class="grade grade-b">Grade B</span>
+      </div>
+
+
+      <!-- 21 -->
+      <div class="mark-card">
+        <span class="subject-code">ENGSW038</span>
+        <h3>Introduction to Internet of Things</h3>
+        <div class="mark-info">
+          <span>Total</span>
+          <strong>440 / 500</strong>
+        </div>
+        <span class="grade grade-a">Grade A</span>
+      </div>
+
+
+      <!-- 22 -->
+      <div class="mark-card">
+        <span class="subject-code">UBA10</span>
+        <h3>Numerical Methods</h3>
+        <div class="mark-info">
+          <span>Total</span>
+          <strong>395.8 / 500</strong>
+        </div>
+        <span class="grade grade-b">Grade B</span>
+      </div>
+
+
+      <!-- 23 -->
+      <div class="mark-card">
+        <span class="subject-code">CSA11</span>
+        <h3>Object Oriented Analysis and Design</h3>
+        <div class="mark-info">
+          <span>Total</span>
+          <strong>417.6 / 500</strong>
+        </div>
+        <span class="grade grade-a">Grade A</span>
+      </div>
+
+
+      <!-- 24 -->
+      <div class="mark-card">
+        <span class="subject-code">DSA01</span>
+        <h3>Object Oriented Programming with C++</h3>
+        <div class="mark-info">
+          <span>Total</span>
+          <strong>342.4 / 500</strong>
+        </div>
+        <span class="grade grade-c">Grade C</span>
+      </div>
+
+
+      <!-- 25 -->
+      <div class="mark-card">
+        <span class="subject-code">CSA04</span>
+        <h3>Operating Systems</h3>
+        <div class="mark-info">
+          <span>Total</span>
+          <strong>363 / 500</strong>
+        </div>
+        <span class="grade grade-b">Grade B</span>
+      </div>
+
+
+      <!-- 26 -->
+      <div class="mark-card">
+        <span class="subject-code">UBA09</span>
+        <h3>Probability and Statistics</h3>
+        <div class="mark-info">
+          <span>Total</span>
+          <strong>390.3 / 500</strong>
+        </div>
+        <span class="grade grade-b">Grade B</span>
+      </div>
+
+
+      <!-- 27 -->
+      <div class="mark-card">
+        <span class="subject-code">SPIC1</span>
+        <h3>Project 1</h3>
+        <div class="mark-info">
+          <span>Total</span>
+          <strong>412 / 500</strong>
+        </div>
+        <span class="grade grade-a">Grade A</span>
+      </div>
+
+
+      <!-- 28 -->
+      <div class="mark-card">
+        <span class="subject-code">SPIC2</span>
+        <h3>Project 2</h3>
+        <div class="mark-info">
+          <span>Total</span>
+          <strong>358 / 500</strong>
+        </div>
+        <span class="grade grade-b">Grade B</span>
+      </div>
+
+
+      <!-- 29 -->
+      <div class="mark-card">
+        <span class="subject-code">CSA08</span>
+        <h3>Python Programming</h3>
+        <div class="mark-info">
+          <span>Total</span>
+          <strong>385 / 500</strong>
+        </div>
+        <span class="grade grade-b">Grade B</span>
+      </div>
+
+
+      <!-- 30 -->
+      <div class="mark-card">
+        <span class="subject-code">CSA10</span>
+        <h3>Software Engineering</h3>
+        <div class="mark-info">
+          <span>Total</span>
+          <strong>415 / 500</strong>
+        </div>
+        <span class="grade grade-a">Grade A</span>
+      </div>
+
+
+      <!-- 31 -->
+      <div class="mark-card">
+        <span class="subject-code">UBA29</span>
+        <h3>Technical English</h3>
+        <div class="mark-info">
+          <span>Total</span>
+          <strong>352 / 500</strong>
+        </div>
+        <span class="grade grade-b">Grade B</span>
+      </div>
+
+
+      <!-- 32 -->
+      <div class="mark-card">
+        <span class="subject-code">CSA13</span>
+        <h3>Theory of Computation</h3>
+        <div class="mark-info">
+          <span>Total</span>
+          <strong>426 / 500</strong>
+        </div>
+        <span class="grade grade-a">Grade A</span>
+      </div>
+
+
+    </div>
+  </div>
+</section>
+
+<section id="education" class="py-24 px-6 bg-[#090e1a] border-t border-slate-800">
+  <div class="max-w-5xl mx-auto">
+    <div class="flex flex-col md:flex-row md:items-end justify-between mb-16">
+      <div><span class="text-xs uppercase tracking-widest text-sky-400 font-bold font-mono">// ACADEMIC TIMELINE</span><h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-2">Education & Qualifications</h2></div>
+      <p class="text-sm text-slate-400 max-w-md mt-4 md:mt-0">Formal engineering and school curriculum track record.</p>
+    </div>
+
+    <div class="relative border-l-2 border-slate-800 ml-4 md:ml-6 space-y-12">
+      <div class="relative pl-8 md:pl-10 group">
+        <div class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-sky-500 ring-4 ring-[#090e1a] group-hover:scale-125 transition"></div>
+        <div class="p-6 rounded-2xl bg-[#0d1322] border border-slate-800 hover:border-sky-500/40 transition">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-2"><span class="text-xs font-bold text-sky-400 uppercase tracking-wider">Undergraduate Degree</span><span class="text-xs font-mono text-slate-400">2023 – 2027 (Pursuing)</span></div>
+          <h3 class="text-xl font-bold text-white">Saveetha Institute of Medical and Technical Sciences, Chennai</h3>
+          <p class="text-sm text-slate-300 font-medium mt-1">Bachelor of Engineering (B.E) in Computer Science & Engineering</p>
+          <div class="mt-4 pt-4 border-t border-slate-800/80 flex flex-wrap items-center justify-between gap-3"><div class="flex items-center gap-2"><span class="text-xs text-slate-400">Cumulative Performance:</span><span class="px-2.5 py-0.5 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-xs font-bold text-emerald-400 font-mono">CGPA: 8.03</span></div><span class="text-xs text-slate-500">Major: Computer Science</span></div>
+        </div>
+      </div>
+
+      <div class="relative pl-8 md:pl-10 group">
+        <div class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-indigo-500 ring-4 ring-[#090e1a] group-hover:scale-125 transition"></div>
+        <div class="p-6 rounded-2xl bg-[#0d1322] border border-slate-800 hover:border-indigo-500/40 transition">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-2"><span class="text-xs font-bold text-indigo-400 uppercase tracking-wider">Higher Secondary Education</span><span class="text-xs font-mono text-slate-400">Completed</span></div>
+          <h3 class="text-xl font-bold text-white">Jeeva Velu International School, Thiruvannamalai</h3>
+          <p class="text-sm text-slate-300 font-medium mt-1">Board of Higher Secondary (Mathematics, Physics, Chemistry Stream)</p>
+          <div class="mt-4 pt-4 border-t border-slate-800/80 flex items-center justify-between"><span class="text-xs text-slate-400">Curriculum: Mathematics / Science Core</span><span class="px-2.5 py-0.5 rounded-full bg-slate-800 text-xs text-slate-300 font-mono">Status: Completed</span></div>
+        </div>
+      </div>
+
+      <div class="relative pl-8 md:pl-10 group">
+        <div class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-slate-600 ring-4 ring-[#090e1a] group-hover:scale-125 transition"></div>
+        <div class="p-6 rounded-2xl bg-[#0d1322] border border-slate-800 hover:border-slate-700 transition">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-2"><span class="text-xs font-bold text-slate-400 uppercase tracking-wider">Secondary Education</span><span class="text-xs font-mono text-slate-400">Completed</span></div>
+          <h3 class="text-xl font-bold text-white">Vignesh International School, Thiruvannamalai</h3>
+          <p class="text-sm text-slate-300 font-medium mt-1">Board of Secondary Education</p>
+          <div class="mt-4 pt-4 border-t border-slate-800/80 flex items-center justify-between"><span class="text-xs text-slate-400">General Core Subjects</span><span class="px-2.5 py-0.5 rounded-full bg-slate-800 text-xs text-slate-300 font-mono">Status: Completed</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="py-24 px-6 border-t border-slate-800 relative bg-[#070b14]">
+  <div class="max-w-5xl mx-auto">
+    <div class="text-center max-w-2xl mx-auto mb-16 space-y-3">
+      <span class="text-xs uppercase tracking-widest text-sky-400 font-bold font-mono">// GET IN TOUCH</span>
+      <h2 class="text-3xl sm:text-5xl font-extrabold text-white">Let's Connect & Build</h2>
+      <p class="text-sm text-slate-400">Interested in discussing technical opportunities, recruitment, or software projects? Reach out through any of the channels below.</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <a href="mailto:sm7512551@gmail.com" class="p-6 rounded-2xl bg-[#0d1322] border border-slate-800 hover:border-sky-500 transition group text-center block">
+        <div class="w-12 h-12 rounded-xl bg-sky-500/10 flex items-center justify-center text-sky-400 text-xl mx-auto mb-4 group-hover:scale-110 transition"><i class="fa-solid fa-envelope"></i></div>
+        <span class="text-xs uppercase tracking-wider text-slate-500 font-semibold block mb-1">Personal Mail</span>
+        <span class="text-sm font-bold text-white group-hover:text-sky-400 transition break-all">sm7512551@gmail.com</span>
+      </a>
+
+      <a href="mailto:monishs1132.sse@saveetha.com" class="p-6 rounded-2xl bg-[#0d1322] border border-slate-800 hover:border-indigo-500 transition group text-center block">
+        <div class="w-12 h-12 rounded-xl bg-indigo-500/10 flex items-center justify-center text-indigo-400 text-xl mx-auto mb-4 group-hover:scale-110 transition"><i class="fa-solid fa-graduation-cap"></i></div>
+        <span class="text-xs uppercase tracking-wider text-slate-500 font-semibold block mb-1">Academic Mail</span>
+        <span class="text-sm font-bold text-white group-hover:text-indigo-400 transition break-all">monishs1132.sse@saveetha.com</span>
+      </a>
+
+      <a href="tel:+919345537968" class="p-6 rounded-2xl bg-[#0d1322] border border-slate-800 hover:border-emerald-500 transition group text-center block">
+        <div class="w-12 h-12 rounded-xl bg-emerald-500/10 flex items-center justify-center text-emerald-400 text-xl mx-auto mb-4 group-hover:scale-110 transition"><i class="fa-solid fa-phone"></i></div>
+        <span class="text-xs uppercase tracking-wider text-slate-500 font-semibold block mb-1">Direct Phone</span>
+        <span class="text-sm font-bold text-white group-hover:text-emerald-400 transition">+91 93455 37968</span>
+      </a>
+    </div>
+
+    <div class="mt-12 p-6 rounded-2xl bg-[#0a0f1d] border border-slate-800 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <span class="text-xs font-mono text-slate-400">Professional Profiles:</span>
+      <div class="flex items-center gap-6 text-sm font-semibold">
+        <a href="https://github.com/monish074" target="_blank" class="text-slate-300 hover:text-sky-400 flex items-center gap-2 transition"><i class="fa-brands fa-github text-base"></i> GitHub Profile</a>
+        <a href="https://www.linkedin.com/in/monish-s-6998a4325?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" class="text-slate-300 hover:text-sky-400 flex items-center gap-2 transition"><i class="fa-brands fa-linkedin text-base"></i> LinkedIn Profile</a>
+        <a href="https://leetcode.com/" target="_blank" class="text-slate-300 hover:text-amber-400 flex items-center gap-2 transition"><i class="fa-solid fa-code text-base"></i> LeetCode</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="py-8 bg-[#04070d] border-t border-slate-900 text-center text-xs text-slate-600 font-mono">
+  <div class="max-w-6xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+    <p>&copy; 2026 MONISH S. Portfolio & Engineering Profile.</p>
+    <p>Built with Tailwind CSS & JavaScript</p>
+  </div>
+</footer>
+
+<script>
+  const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+  const mobileMenu = document.getElementById('mobileMenu');
+
+  mobileMenuBtn.addEventListener('click', () => {
+    mobileMenu.classList.toggle('hidden');
+  });
+
+  document.querySelectorAll('.mobile-link').forEach(link => {
+    link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+  });
+
+
+  /*
+   * =========================================================
+   * ORIGINAL CERTIFICATE PDF FILES
+   * =========================================================
+   *
+   * Put these five PDF files inside:
+   *
+   * certificates/
+   *
+   * beside this index.html file.
+   */
+
+  const certificates = {
+
+    'oracle-sql': {
+      issuer: 'Oracle University • Original Certificate',
+      file: 'certificates/oracle-sql.pdf'
+    },
+
+    'nptel-hci': {
+      issuer: 'NPTEL • Human Computer Interaction • Original Certificate',
+      file: 'certificates/nptel-hci.pdf'
+    },
+
+    'nptel-iot': {
+      issuer: 'NPTEL • Introduction to Internet of Things • Original Certificate',
+      file: 'certificates/nptel-iot.pdf'
+    },
+
+    'makjuz-fs': {
+      issuer: 'MAKJUZ Technologies • Full Stack Internship • Original Certificate',
+      file: 'certificates/makjuz-fullstack.pdf'
+    },
+
+    'makjuz-ds': {
+      issuer: 'MAKJUZ Technologies • Data Science Internship • Original Certificate',
+      file: 'certificates/makjuz-datascience.pdf'
+    }
+
+  };
+
+
+  function openCertModal(certKey) {
+
+    const modal = document.getElementById('certModal');
+    const frame = document.getElementById('certFrame');
+    const issuer = document.getElementById('modalCertIssuer');
+    const fullScreenButton = document.getElementById('openFullCertificate');
+
+    const certificate = certificates[certKey];
+
+    if (!certificate) {
+      console.error('Certificate not found:', certKey);
+      return;
+    }
+
+    issuer.textContent = certificate.issuer;
+
+    /*
+     * Add PDF viewer parameters.
+     * toolbar=1 keeps browser PDF controls available.
+     */
+    frame.src = certificate.file + '#toolbar=1&navpanes=0&scrollbar=1';
+
+    fullScreenButton.href = certificate.file;
+    fullScreenButton.classList.remove('hidden');
+    fullScreenButton.classList.add('sm:flex');
+
+    modal.classList.remove('hidden');
+
+    document.body.style.overflow = 'hidden';
+  }
+
+
+  function closeCertModal() {
+
+    const modal = document.getElementById('certModal');
+    const frame = document.getElementById('certFrame');
+    const fullScreenButton = document.getElementById('openFullCertificate');
+
+    modal.classList.add('hidden');
+
+    /*
+     * Clear the PDF when closing.
+     */
+    frame.src = '';
+
+    fullScreenButton.href = '#';
+    fullScreenButton.classList.add('hidden');
+    fullScreenButton.classList.remove('sm:flex');
+
+    document.body.style.overflow = 'auto';
+  }
+
+
+  /*
+   * Close with Escape key
+   */
+  window.addEventListener('keydown', (e) => {
+
+    if (e.key === 'Escape') {
+      closeCertModal();
+    }
+
+  });
+
+
+  /*
+   * Close by clicking outside the modal
+   */
+  document.getElementById('certModal').addEventListener('click', (e) => {
+
+    if (e.target.id === 'certModal') {
+      closeCertModal();
+    }
+
+  });
+
+</script>
+
+</body>
+</html>
